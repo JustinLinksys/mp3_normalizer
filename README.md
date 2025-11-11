@@ -5,6 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey.svg)](https://www.apple.com/macos/)
+[![GitHub](https://img.shields.io/badge/GitHub-mp3__normalizer-black.svg)](https://github.com/JustinLinksys/mp3_normalizer)
 
 ---
 
@@ -75,9 +76,9 @@ mp3_normalize/
 ### 2. 安裝
 
 ```bash
-# 克隆專案（如果需要）
-git clone <repository-url>
-cd mp3_normalize
+# 克隆專案
+git clone git@github.com:JustinLinksys/mp3_normalizer.git
+cd mp3_normalizer
 
 # 創建虛擬環境
 python3 -m venv venv
@@ -240,8 +241,8 @@ pip install -r requirements.txt
 
 ```bash
 # 克隆專案
-git clone <repository-url>
-cd mp3_normalize
+git clone git@github.com:JustinLinksys/mp3_normalizer.git
+cd mp3_normalizer
 
 # 創建開發環境
 python3 -m venv venv
@@ -272,8 +273,14 @@ MIT License - 詳見 [LICENSE](LICENSE) 檔案
 
 如有問題或建議，請：
 - 查看 [文件](docs/)
-- 提交 [Issue](issues/)
+- 提交 [Issue](https://github.com/JustinLinksys/mp3_normalizer/issues)
 - 查看 [日誌](logs/normalizer.log)
+
+## 🔗 連結
+
+- **GitHub**: https://github.com/JustinLinksys/mp3_normalizer
+- **Issues**: https://github.com/JustinLinksys/mp3_normalizer/issues
+- **Releases**: https://github.com/JustinLinksys/mp3_normalizer/releases
 
 ---
 
